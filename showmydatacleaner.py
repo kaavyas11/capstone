@@ -2,7 +2,7 @@
 import pandas as pd
 
 PATH = "/Users/oddish/Downloads/anes_timeseries_2020_csv_20220210/anes_timeseries_2020_csv_20220210.csv"
-SEED, N_MAX = 42, 1500     # ShowMyData is snappier with ~1,000-2,000 rows; set N_MAX=None for all
+SEED, N_MAX = 42, 1500    
 
 cols = ["V202162",                 # union thermometer (outcome)
         "V201255", "V202377", "V201403",   # workers' rights items
