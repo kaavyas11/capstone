@@ -1,0 +1,9 @@
+numpy
+pandas
+matplotlib
+statsmodels
+plotly
+scipy
+shiny
+shinywidgets
+scikit-learn
