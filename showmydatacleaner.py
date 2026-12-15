@@ -1,3 +1,4 @@
+# this creates the csvs for the comparison that is used in the showmydata dashboards (csvs are also here)  
 import pandas as pd
 
 PATH = "/Users/oddish/Downloads/anes_timeseries_2020_csv_20220210/anes_timeseries_2020_csv_20220210.csv"
